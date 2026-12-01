@@ -451,7 +451,16 @@ nav .menu a:has(.menu-icon) {
   margin: 0 auto 12px;
 }
 
-/* App Store badge (official Apple artwork; don't recolor or restyle) */
+/* Store badges row */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+/* App Store / Google Play badges (official store artwork; don't recolor or restyle) */
 .app-store-badge {
   display: inline-block;
   line-height: 0;
